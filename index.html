@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canva Creator Bonus Bundle — 3 Exclusive Bonuses</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,700&family=Epilogue:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0B0A08;
+  --surface: #141210;
+  --surface2: #1C1916;
+  --border: rgba(255,255,255,0.07);
+  --text: #F0EAE0;
+  --muted: #7A6E62;
+  --gold: #D4A853;
+  --gold2: #F0C96A;
+  --coral: #E86845;
+  --teal: #3FBFA0;
+  --lavender: #A48FD4;
+  --white: #FFFFFF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Epilogue',sans-serif;
+  font-weight:300;
+  overflow-x:hidden;
+}
+
+/* ─── NOISE OVERLAY ─── */
+body::before{
+  content:'';
+  position:fixed;
+  inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events:none;
+  z-index:0;
+  opacity:0.6;
+}
+
+/* ─── NAV ─── */
+nav{
+  position:fixed;
+  top:0;left:0;right:0;
+  z-index:100;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 40px;
+  background:rgba(11,10,8,0.85);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+}
+.nav-logo{
+  font-family:'Fraunces',serif;
+  font-size:18px;
+  font-weight:700;
+  color:var(--gold);
+  letter-spacing:0.02em;
+}
+.nav-links{
+  display:flex;
+  gap:32px;
+  list-style:none;
+}
+.nav-links a{
+  color:var(--muted);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.05em;
+  transition:color 0.2s;
+}
+.nav-links a:hover{color:var(--text)}
+
+/* ─── HERO ─── */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:120px 24px 80px;
+  position:relative;
+  overflow:hidden;
+}
+.hero-glow{
+  position:absolute;
+  width:700px;height:700px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(212,168,83,0.12) 0%, transparent 70%);
+  top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  pointer-events:none;
+}
+.hero-glow2{
+  position:absolute;
+  width:400px;height:400px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(232,104,69,0.08) 0%, transparent 70%);
+  top:20%;right:10%;
+  pointer-events:none;
+}
+.tag{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:rgba(212,168,83,0.12);
+  border:1px solid rgba(212,168,83,0.3);
+  color:var(--gold2);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  padding:7px 18px;
+  border-radius:100px;
+  margin-bottom:36px;
+  animation:fadeUp 0.8s ease both;
+}
+.hero h1{
+  font-family:'Fraunces',serif;
+  font-size:clamp(46px,7vw,100px);
+  font-weight:900;
+  line-height:1.0;
+  color:var(--white);
+  max-width:860px;
+  animation:fadeUp 0.8s 0.1s ease both;
+}
+.hero h1 .hl{color:var(--gold)}
+.hero h1 em{
+  font-style:italic;
+  font-weight:700;
+  color:var(--coral);
+}
+.hero-desc{
+  margin-top:24px;
+  font-size:18px;
+  color:var(--muted);
+  max-width:560px;
+  line-height:1.65;
+  animation:fadeUp 0.8s 0.2s ease both;
+}
+.bonus-pills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  justify-content:center;
+  margin-top:44px;
+  animation:fadeUp 0.8s 0.3s ease both;
+}
+.pill{
+  padding:12px 24px;
+  border-radius:100px;
+  font-size:14px;
+  font-weight:500;
+  border:1px solid;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.pill-1{background:rgba(212,168,83,0.1);border-color:rgba(212,168,83,0.35);color:var(--gold2)}
+.pill-2{background:rgba(63,191,160,0.1);border-color:rgba(63,191,160,0.35);color:var(--teal)}
+.pill-3{background:rgba(164,143,212,0.1);border-color:rgba(164,143,212,0.35);color:var(--lavender)}
+.scroll-cue{
+  position:absolute;
+  bottom:36px;left:50%;
+  transform:translateX(-50%);
+  display:flex;flex-direction:column;
+  align-items:center;gap:8px;
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:0.15em;
+  text-transform:uppercase;
+  animation:fadeUp 1s 0.8s ease both;
+}
+.scroll-cue::after{
+  content:'';
+  width:1px;height:36px;
+  background:linear-gradient(var(--muted),transparent);
+  animation:pulse 2s ease-in-out infinite;
+}
+
+/* ─── SECTION SHARED ─── */
+.sec{
+  max-width:1160px;
+  margin:0 auto;
+  padding:100px 24px;
+  position:relative;z-index:1;
+}
+.sec-eyebrow{
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  margin-bottom:14px;
+}
+.sec-title{
+  font-family:'Fraunces',serif;
+  font-size:clamp(32px,4vw,58px);
+  font-weight:900;
+  line-height:1.05;
+  color:var(--white);
+  margin-bottom:16px;
+}
+.sec-sub{
+  font-size:16px;
+  color:var(--muted);
+  max-width:500px;
+  line-height:1.6;
+  margin-bottom:56px;
+}
+.divider{
+  width:100%;
+  height:1px;
+  background:var(--border);
+}
+
+/* ═══════════════════════════════════
+   BONUS 1 — 100 CONTENT IDEAS
+═══════════════════════════════════ */
+#bonus1{background:var(--bg)}
+.tabs{
+  display:flex;
+  gap:4px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:6px;
+  margin-bottom:40px;
+  flex-wrap:wrap;
+}
+.tab-btn{
+  flex:1;
+  min-width:140px;
+  padding:10px 16px;
+  border:none;
+  background:transparent;
+  color:var(--muted);
+  font-family:'Epilogue',sans-serif;
+  font-size:13px;
+  font-weight:500;
+  border-radius:10px;
+  cursor:pointer;
+  transition:all 0.2s;
+  display:flex;align-items:center;
+  gap:8px;justify-content:center;
+}
+.tab-btn.active{
+  background:var(--surface2);
+  color:var(--white);
+  box-shadow:0 2px 12px rgba(0,0,0,0.3);
+}
+.tab-btn .emoji{font-size:16px}
+.tab-panel{display:none}
+.tab-panel.active{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.idea-card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:16px 18px;
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  transition:border-color 0.2s,background 0.2s;
+}
+.idea-card:hover{
+  border-color:rgba(212,168,83,0.25);
+  background:var(--surface2);
+}
+.idea-n{
+  font-family:'Fraunces',serif;
+  font-size:12px;
+  font-weight:700;
+  min-width:24px;
+  padding-top:1px;
+}
+.idea-t{
+  font-size:13.5px;
+  line-height:1.5;
+  color:#C8BEB4;
+}
+
+/* ═══════════════════════════════════
+   BONUS 2 — 50 COLOR COMBOS
+═══════════════════════════════════ */
+#bonus2{background:var(--surface)}
+.color-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+  gap:16px;
+}
+.color-card{
+  border-radius:16px;
+  overflow:hidden;
+  border:1px solid var(--border);
+  transition:transform 0.2s,box-shadow 0.2s;
+  cursor:default;
+}
+.color-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 16px 40px rgba(0,0,0,0.4);
+}
+.color-swatches{
+  display:flex;
+  height:90px;
+}
+.swatch{flex:1}
+.color-info{
+  background:var(--surface2);
+  padding:14px 16px;
+}
+.color-name{
+  font-family:'Fraunces',serif;
+  font-size:14px;
+  font-weight:700;
+  color:var(--white);
+  margin-bottom:4px;
+}
+.color-codes{
+  font-size:11px;
+  color:var(--muted);
+  font-weight:500;
+  letter-spacing:0.03em;
+}
+.color-tag{
+  display:inline-block;
+  margin-top:8px;
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  padding:3px 8px;
+  border-radius:100px;
+  background:rgba(255,255,255,0.06);
+  color:var(--muted);
+}
+
+/* ═══════════════════════════════════
+   BONUS 3 — 30-DAY CHALLENGE
+═══════════════════════════════════ */
+#bonus3{background:var(--bg)}
+.week-label{
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin:36px 0 16px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.week-label::after{
+  content:'';flex:1;height:1px;background:var(--border);
+}
+.challenge-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:12px;
+}
+.day-card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:20px;
+  display:flex;
+  gap:16px;
+  align-items:flex-start;
+  transition:all 0.2s;
+  position:relative;
+  overflow:hidden;
+}
+.day-card::before{
+  content:'';
+  position:absolute;
+  left:0;top:0;bottom:0;
+  width:3px;
+  border-radius:3px 0 0 3px;
+}
+.day-card.week1::before{background:var(--gold)}
+.day-card.week2::before{background:var(--coral)}
+.day-card.week3::before{background:var(--teal)}
+.day-card.week4::before{background:var(--lavender)}
+.day-card.week5::before{background:#E84094}
+.day-card:hover{border-color:rgba(255,255,255,0.12);background:var(--surface2)}
+.day-num{
+  font-family:'Fraunces',serif;
+  font-size:28px;
+  font-weight:900;
+  line-height:1;
+  opacity:0.25;
+  min-width:40px;
+}
+.day-content{}
+.day-title{
+  font-size:14px;
+  font-weight:600;
+  color:var(--white);
+  margin-bottom:5px;
+  line-height:1.3;
+}
+.day-tip{
+  font-size:12.5px;
+  color:var(--muted);
+  line-height:1.5;
+}
+
+/* ─── CTA ─── */
+.cta-wrap{
+  background:var(--surface);
+  border-top:1px solid var(--border);
+  text-align:center;
+  padding:100px 24px;
+  position:relative;overflow:hidden;
+}
+.cta-wrap::before{
+  content:'';
+  position:absolute;
+  width:600px;height:400px;
+  border-radius:50%;
+  background:radial-gradient(ellipse,rgba(212,168,83,0.1) 0%,transparent 70%);
+  top:50%;left:50%;transform:translate(-50%,-50%);
+  pointer-events:none;
+}
+.cta-wrap h2{
+  font-family:'Fraunces',serif;
+  font-size:clamp(36px,5vw,72px);
+  font-weight:900;
+  color:var(--white);
+  line-height:1.05;
+  max-width:700px;
+  margin:0 auto 20px;
+}
+.cta-wrap h2 em{font-style:italic;color:var(--gold)}
+.cta-wrap p{
+  font-size:17px;
+  color:var(--muted);
+  max-width:420px;
+  margin:0 auto 40px;
+  line-height:1.6;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  background:var(--gold);
+  color:#0B0A08;
+  font-family:'Epilogue',sans-serif;
+  font-size:15px;
+  font-weight:600;
+  padding:17px 40px;
+  border-radius:100px;
+  text-decoration:none;
+  transition:background 0.2s,transform 0.2s,box-shadow 0.2s;
+  box-shadow:0 8px 32px rgba(212,168,83,0.25);
+}
+.btn:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 16px 40px rgba(212,168,83,0.35)}
+
+/* ─── FOOTER ─── */
+footer{
+  background:var(--bg);
+  border-top:1px solid var(--border);
+  padding:28px 24px;
+  text-align:center;
+  font-size:13px;
+  color:var(--muted);
+}
+footer strong{color:var(--gold)}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes pulse{
+  0%,100%{opacity:0.3}
+  50%{opacity:1}
+}
+.reveal{
+  opacity:0;
+  transform:translateY(24px);
+  transition:opacity 0.6s ease,transform 0.6s ease;
+}
+.reveal.visible{
+  opacity:1;transform:none;
+}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:640px){
+  nav{padding:14px 20px}
+  .nav-links{display:none}
+  .tabs{flex-direction:column}
+  .tab-btn{min-width:unset}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">✦ Canva Bonus Bundle</div>
+  <ul class="nav-links">
+    <li><a href="#bonus1">100 Ideas</a></li>
+    <li><a href="#bonus2">50 Colors</a></li>
+    <li><a href="#bonus3">30-Day Challenge</a></li>
+  </ul>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="tag">🎁 3 Exclusive Bonuses Included</div>
+  <h1>Your Complete<br><em>Canva</em> Creator<br><span class="hl">Toolkit</span></h1>
+  <p class="hero-desc">Everything you need to design with confidence, create with purpose, and post without the panic.</p>
+  <div class="bonus-pills">
+    <div class="pill pill-1">✦ 100 Viral Content Ideas</div>
+    <div class="pill pill-2">◈ 50 Color Combinations</div>
+    <div class="pill pill-3">◉ 30-Day Design Challenge</div>
+  </div>
+  <div class="scroll-cue">Explore Bonuses</div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ BONUS 1 ══ -->
+<section id="bonus1">
+<div class="sec">
+  <p class="sec-eyebrow" style="color:var(--gold)">🎁 Bonus One</p>
+  <h2 class="sec-title">100 Viral-Style<br>Canva Content Ideas</h2>
+  <p class="sec-sub">Solve the "I don't know what to post" problem — forever. Five categories, 20 ideas each.</p>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab('motiv')"><span class="emoji">🔥</span>Motivational</button>
+    <button class="tab-btn" onclick="showTab('promo')"><span class="emoji">📣</span>Promotional</button>
+    <button class="tab-btn" onclick="showTab('carousel')"><span class="emoji">🎠</span>Carousels</button>
+    <button class="tab-btn" onclick="showTab('story')"><span class="emoji">📖</span>Stories</button>
+    <button class="tab-btn" onclick="showTab('edu')"><span class="emoji">🎓</span>Educational</button>
+  </div>
+
+  <div id="motiv" class="tab-panel active"></div>
+  <div id="promo" class="tab-panel"></div>
+  <div id="carousel" class="tab-panel"></div>
+  <div id="story" class="tab-panel"></div>
+  <div id="edu" class="tab-panel"></div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ BONUS 2 ══ -->
+<section id="bonus2">
+<div class="sec">
+  <p class="sec-eyebrow" style="color:var(--teal)">🎨 Bonus Two</p>
+  <h2 class="sec-title">50 Canva Color<br>Combinations</h2>
+  <p class="sec-sub">Curated palettes for every brand mood. Copy the hex codes straight into Canva.</p>
+  <div class="color-grid" id="colorGrid"></div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ BONUS 3 ══ -->
+<section id="bonus3">
+<div class="sec">
+  <p class="sec-eyebrow" style="color:var(--lavender)">🗓️ Bonus Three</p>
+  <h2 class="sec-title">30-Day Canva<br>Design Challenge</h2>
+  <p class="sec-sub">One creative prompt per day. Build your skills, grow your portfolio, and stay consistent for a full month.</p>
+
+  <div id="challengeWrap"></div>
+</div>
+</section>
+
+<!-- ══ CTA ══ -->
+<div class="cta-wrap">
+  <h2>Ready to Create<br>Something <em>Unforgettable?</em></h2>
+  <p>Three bonuses. Endless creative possibilities. Your Canva game will never be the same.</p>
+  <a href="#" class="btn">🚀 Claim Your Bonus Bundle</a>
+</div>
+
+<footer>
+  <strong>Canva Creator Bonus Bundle</strong> &nbsp;·&nbsp; 100 Content Ideas · 50 Color Combos · 30-Day Challenge &nbsp;·&nbsp; Start creating today.
+</footer>
+
+<script>
+/* ── BONUS 1: 100 IDEAS ── */
+const ideas = {
+  motiv: [
+    "Bold quote overlay on a minimal gradient background",
+    '"Monday Mindset" weekly series — new quote every week',
+    "Before & after transformation story (your journey)",
+    "Fill-in-the-blank community engagement prompt",
+    "Affirmation countdown: 5 things to believe today",
+    '"This time last year I…" milestone reflection post',
+    "Color-blocked inspirational word art in 2 tones",
+    "Handwritten-style quote card on textured background",
+    "Progress > Perfection reminder graphic with icons",
+    "Daily habit tracker — shareable highlight cover",
+    "Gratitude list aesthetic post with soft palette",
+    'Pastel gradient "You\'ve got this" reminder card',
+    "Seasonal goal-setting announcement post",
+    "Podcast episode quote pull-out graphic",
+    "Duotone portrait + one powerful word overlay",
+    "Split-screen contrast: old mindset vs. new mindset",
+    '"Normalize…" bold opinion card post',
+    "Milestone celebration graphic with confetti effect",
+    "Morning routine checklist infographic",
+    "Weekly wins reflection prompt post"
+  ],
+  promo: [
+    "Limited-time offer with bold countdown timer",
+    "New product / service launch announcement",
+    "Client testimonial quote card with photo frame",
+    "Price reveal graphic with dramatic dark background",
+    "Bundle deal breakdown with icon list",
+    "Flash sale post — oversized bold typography",
+    "Waitlist-opening announcement with teaser visual",
+    "Behind-the-scenes: product creation process",
+    "Features vs. benefits split comparison post",
+    '"This is for you if…" ideal client targeting post',
+    "FAQ card — answers in speech-bubble style",
+    "Social proof stats graphic: numbers that impress",
+    "Free resource / lead magnet opt-in promo card",
+    "Seasonal collection or limited edition launch",
+    "Affiliate or collab partner announcement post",
+    "Founder story mini-biography graphic",
+    "Old way vs. your solution comparison post",
+    "Workshop or webinar event flyer",
+    "Collaboration announcement with co-brand logos",
+    "Back-in-stock urgency alert graphic"
+  ],
+  carousel: [
+    '"5 Mistakes You\'re Making in [Niche]" — swipe deck',
+    "Step-by-step tutorial: how to do X in 5 slides",
+    "Myth vs. fact swipe series (3–7 busted myths)",
+    "Tools I use daily — curated resource list slides",
+    '"How I went from X to Y" personal story arc slides',
+    "Product feature deep-dive — one feature per slide",
+    "Do this / Not that contrast carousel",
+    "Year-in-review: stats, highlights, growth wins",
+    "Client case study: problem → solution → results",
+    "Niche glossary — define 5–10 key terms",
+    '"Questions I always get asked" — Q&A carousel',
+    "Day-in-the-life schedule breakdown slides",
+    "Pros & cons of a trending topic in your niche",
+    "Process breakdown: from idea to published post",
+    "Book or podcast roundup with mini-reviews",
+    "Checklist carousel with tick-box visual style",
+    "Industry leader quotes + your honest take",
+    '"Before you buy" buying-guide decision slides',
+    "Success formula breakdown: the recipe carousel",
+    "Audience appreciation + milestone celebration slides"
+  ],
+  story: [
+    'Poll: "Which do you prefer?" — A vs. B tap vote',
+    "Quiz: test your knowledge tap-through story",
+    "This or That — product or lifestyle edition",
+    "Countdown sticker story for upcoming event",
+    "Behind-the-scenes of your daily routine",
+    '"Ask Me Anything" Q&A box opener story',
+    "Link-in-bio teaser with animated arrow",
+    "Mini 3-frame tutorial — quick win tip",
+    "Flash giveaway announcement story",
+    "Soft-launch sneak peek — blurred reveal style",
+    '"Tell me your morning routine" community prompt',
+    "Emoji-scale reaction poll for opinion posts",
+    "Repurposed carousel cover as a story teaser",
+    "Brand mood board — aesthetic palette story",
+    '"Save this for later!" reminder story with flair',
+    "New blog / podcast / video drop alert",
+    "User-generated content reshare with branded frame",
+    "Day 1 vs. Now — transformation story arc",
+    "Challenge invite with how-to instructions",
+    "Trending audio quote + song credit story"
+  ],
+  edu: [
+    "Beginner's guide infographic for your niche",
+    '"Did You Know?" stat fact card series',
+    "Buzzword explainer: define the jargon simply",
+    "Industry trend breakdown with data visualization",
+    "Numbers & statistics visual — big bold data post",
+    "How-to flowchart: decision diagram graphic",
+    "Historical timeline of your niche or industry",
+    "Common misconception — correction post with proof",
+    "Annotated screenshot walkthrough tutorial",
+    "What experts say vs. the real truth",
+    '"Should You…?" decision-tree graphic post',
+    "Color-coded comparison table: option A vs. B vs. C",
+    "Resource roundup with star ratings & short reviews",
+    "Red flag vs. green flag checklist in your niche",
+    "3 skill levels: beginner / intermediate / pro tips",
+    "Trending audio / format explained for beginners",
+    "Platform algorithm update plain-english breakdown",
+    "Science-backed tip with source attribution",
+    "Honest tool review: pros, cons, cost, verdict",
+    '"Steal My Strategy" template or framework reveal'
+  ]
+};
+
+const ideaColors = {motiv:'#D4A853',promo:'#E86845',carousel:'#3FBFA0',story:'#A48FD4',edu:'#E84094'};
+
+Object.entries(ideas).forEach(([key, list]) => {
+  const panel = document.getElementById(key);
+  list.forEach((text, i) => {
+    const card = document.createElement('div');
+    card.className = 'idea-card';
+    const base = {motiv:0,promo:20,carousel:40,story:60,edu:80}[key];
+    card.innerHTML = `<span class="idea-n" style="color:${ideaColors[key]}">${String(base+i+1).padStart(2,'0')}</span><span class="idea-t">${text}</span>`;
+    panel.appendChild(card);
+  });
+});
+
+function showTab(key){
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(key).classList.add('active');
+  event.currentTarget.classList.add('active');
+}
+
+/* ── BONUS 2: 50 COLOR COMBOS ── */
+const colors = [
+  {name:"Golden Dusk",swatches:["#1A0A2E","#E8A020","#F5C860"],tag:"Luxury"},
+  {name:"Ocean Mint",swatches:["#0D4F4A","#3FBFA0","#E0F7F4"],tag:"Fresh"},
+  {name:"Rose Noir",swatches:["#1C0A0A","#D4456A","#FBD5DF"],tag:"Romantic"},
+  {name:"Desert Sand",swatches:["#8B5E3C","#E8C99A","#FFF8EE"],tag:"Earthy"},
+  {name:"Electric Night",swatches:["#0A0A1A","#4A3FE8","#B8B4FF"],tag:"Bold"},
+  {name:"Sage & Cream",swatches:["#3D6B5A","#A8C5BB","#F5F0E8"],tag:"Calm"},
+  {name:"Coral Pop",swatches:["#E85D3A","#FF9F7A","#FFF2EE"],tag:"Vibrant"},
+  {name:"Midnight Plum",swatches:["#2A0A3E","#8A4FD4","#E8D4FF"],tag:"Moody"},
+  {name:"Lemon Zest",swatches:["#2E2A00","#F5C800","#FFFBE0"],tag:"Energetic"},
+  {name:"Blush Marble",swatches:["#F5E0E8","#D4A0B8","#8B4A6A"],tag:"Feminine"},
+  {name:"Slate Steel",swatches:["#1A2030","#4A6080","#C0D0E0"],tag:"Professional"},
+  {name:"Flamingo Sky",swatches:["#FF9EBB","#FF5F8F","#2A0A18"],tag:"Playful"},
+  {name:"Forest Depth",swatches:["#0A1A10","#2D6A3F","#A8D4B2"],tag:"Natural"},
+  {name:"Tangerine Dusk",swatches:["#1A0800","#E87A20","#FFD4A8"],tag:"Warm"},
+  {name:"Icy Lavender",swatches:["#E8E0FF","#A890E8","#2A1A5A"],tag:"Dreamy"},
+  {name:"Brick & Ivory",swatches:["#8B2A1A","#D46A50","#FFF5F0"],tag:"Classic"},
+  {name:"Neon Jungle",swatches:["#0A1A0A","#00E87A","#B8FFD4"],tag:"Electric"},
+  {name:"Caramel Latte",swatches:["#3A1800","#8B5A2A","#F0D4A8"],tag:"Cozy"},
+  {name:"Sky Pop",swatches:["#0A3A8B","#3A90E8","#D4EEFF"],tag:"Bright"},
+  {name:"Charcoal Rose",swatches:["#2A1A1A","#8B4A5A","#F5D4DC"],tag:"Elegant"},
+  {name:"Pistachio Cream",swatches:["#A8D4A0","#3D6B30","#F8FFF0"],tag:"Soft"},
+  {name:"Sunset Drama",swatches:["#1A0008","#E84080","#FFB840"],tag:"Bold"},
+  {name:"Arctic Blue",swatches:["#EAF4FF","#5AAAE8","#1A3A6A"],tag:"Clean"},
+  {name:"Terra Cotta",swatches:["#C86840","#F5A882","#FFF0E8"],tag:"Rustic"},
+  {name:"Berry Noir",swatches:["#0A000A","#7A1A6A","#D4A8CC"],tag:"Rich"},
+  {name:"Gold & Ink",swatches:["#0A0800","#D4A020","#FFFAE8"],tag:"Premium"},
+  {name:"Seafoam Dream",swatches:["#E0F8F2","#5AC8A8","#1A4A3A"],tag:"Serene"},
+  {name:"Mango Tango",swatches:["#FF6A00","#FFB840","#FFF4D4"],tag:"Tropical"},
+  {name:"Dusty Mauve",swatches:["#2A1828","#9A6888","#F0D8E8"],tag:"Vintage"},
+  {name:"Midnight Teal",swatches:["#041A18","#0A6A60","#80D4CC"],tag:"Deep"},
+  {name:"Pastel Rainbow",swatches:["#FFD4E8","#D4E8FF","#D4FFD8"],tag:"Whimsy"},
+  {name:"Bourbon Honey",swatches:["#2A1000","#A86820","#F5D080"],tag:"Warm"},
+  {name:"Storm Grey",swatches:["#1A1A2A","#4A4A6A","#C0C0D8"],tag:"Neutral"},
+  {name:"Cherry Blossom",swatches:["#FFE8F0","#F0A0B8","#A83060"],tag:"Spring"},
+  {name:"Olive Night",swatches:["#0A0C04","#4A5820","#B8C880"],tag:"Urban"},
+  {name:"Cobalt Dreams",swatches:["#0A0A28","#1A40C8","#80A8FF"],tag:"Digital"},
+  {name:"Warm Sand",swatches:["#F0E0C0","#C8A060","#5A3A10"],tag:"Natural"},
+  {name:"Neon Noir",swatches:["#080010","#C800FF","#E880FF"],tag:"Cyber"},
+  {name:"Matcha Zen",swatches:["#F0F8E8","#80B840","#2A4010"],tag:"Organic"},
+  {name:"Deep Burgundy",swatches:["#2A0010","#800838","#F0A0B8"],tag:"Luxe"},
+  {name:"Sky & Stone",swatches:["#E8F4FF","#7AAAD0","#3A5A70"],tag:"Airy"},
+  {name:"Amber Ember",swatches:["#1A0800","#D47020","#FFD088"],tag:"Fire"},
+  {name:"Soft Denim",swatches:["#D8E8F8","#5880A8","#1A3050"],tag:"Casual"},
+  {name:"Tropical Storm",swatches:["#041820","#0A7868","#40FFD8"],tag:"Vivid"},
+  {name:"Peach Fuzz",swatches:["#FFF0E8","#F0A880","#A85040"],tag:"Gentle"},
+  {name:"Eclipse",swatches:["#000000","#404040","#D0D0D0"],tag:"Minimal"},
+  {name:"Candy Pop",swatches:["#FF80C0","#80C0FF","#FFFF80"],tag:"Fun"},
+  {name:"Rustic Pine",swatches:["#0A1808","#2A5828","#A8C8A0"],tag:"Organic"},
+  {name:"Violet Smoke",swatches:["#18081A","#6830A8","#D0A8E8"],tag:"Mystical"},
+  {name:"Champagne Gold",swatches:["#FAF0D8","#D4B060","#7A5820"],tag:"Elegant"}
+];
+
+const cg = document.getElementById('colorGrid');
+colors.forEach(c=>{
+  const card = document.createElement('div');
+  card.className = 'color-card';
+  const swHTML = c.swatches.map(s=>`<div class="swatch" style="background:${s}"></div>`).join('');
+  card.innerHTML = `
+    <div class="color-swatches">${swHTML}</div>
+    <div class="color-info">
+      <div class="color-name">${c.name}</div>
+      <div class="color-codes">${c.swatches.join(' · ')}</div>
+      <span class="color-tag">${c.tag}</span>
+    </div>`;
+  cg.appendChild(card);
+});
+
+/* ── BONUS 3: 30-DAY CHALLENGE ── */
+const challenge = [
+  // Week 1
+  {d:1,t:"Your Brand Introduction",tip:"Design a 'Who I Am' post. Use your brand colors and a clean layout.",w:1},
+  {d:2,t:"Quote Card",tip:"Pick a quote that resonates with your niche. Make it bold and shareable.",w:1},
+  {d:3,t:"Color Palette Showcase",tip:"Create a post showing your brand palette — name each color.",w:1},
+  {d:4,t:"Typography Experiment",tip:"Use only text — no images. Make typography the hero.",w:1},
+  {d:5,t:"Infographic (3 facts)",tip:"Share 3 surprising facts about your niche in a visual layout.",w:1},
+  {d:6,t:"Before & After",tip:"Two-panel design: show a transformation relevant to your audience.",w:1},
+  {d:7,t:"Week 1 Recap Carousel",tip:"Compile your 6 designs into a swipe carousel. Reflect on what you learned.",w:1},
+  // Week 2
+  {d:8,t:"Product or Service Spotlight",tip:"Showcase one offer with a clean promotional graphic.",w:2},
+  {d:9,t:"Customer Testimonial",tip:"Turn a real review into a styled quote card with credibility.",w:2},
+  {d:10,t:"Step-by-Step Tutorial",tip:"Break down a process into 3–5 illustrated steps.",w:2},
+  {d:11,t:"Myth Buster",tip:"Debunk one common myth in your niche. Contrast layout works great.",w:2},
+  {d:12,t:"Mood Board",tip:"Create an aesthetic collage that represents your brand vibe.",w:2},
+  {d:13,t:"Numbers Post",tip:"Turn a compelling stat or metric into a bold data visual.",w:2},
+  {d:14,t:"Giveaway Graphic",tip:"Design a giveaway or freebie announcement — make it irresistible.",w:2},
+  // Week 3
+  {d:15,t:"Story Set (3 frames)",tip:"Design a 3-part story sequence: hook → value → CTA.",w:3},
+  {d:16,t:"Comparison Post",tip:"This vs. That — use a two-column layout for contrast.",w:3},
+  {d:17,t:"Day in the Life",tip:"Illustrate your typical day as a graphic timeline.",w:3},
+  {d:18,t:"Checklist Post",tip:"Create a visual checklist — make each item look like a designed element.",w:3},
+  {d:19,t:"Resource Roundup",tip:"List your top 5 tools or books. Use icons and a grid layout.",w:3},
+  {d:20,t:"Poll Graphic",tip:"Design a This or That poll visual for Stories or feed.",w:3},
+  {d:21,t:"Motivational Poster",tip:"Go big — design a full-bleed motivational poster. No limits.",w:3},
+  // Week 4
+  {d:22,t:"Event or Workshop Flyer",tip:"Create a professional event announcement with all key details.",w:4},
+  {d:23,t:"FAQ Post",tip:"Answer 3 FAQs in a visual format. Use icons and clear hierarchy.",w:4},
+  {d:24,t:"Behind the Scenes",tip:"Give a visual peek into your process or workspace.",w:4},
+  {d:25,t:"Social Proof Graphic",tip:"Highlight a result, metric, or testimonial in a data-driven visual.",w:4},
+  {d:26,t:"Trend or News Post",tip:"Design a timely graphic about a trend in your niche.",w:4},
+  {d:27,t:"Seasonal / Holiday Post",tip:"Tie in a relevant upcoming occasion with branded design.",w:4},
+  {d:28,t:"Personal Story Graphic",tip:"Share a brief personal story — connect with your audience emotionally.",w:4},
+  // Week 5
+  {d:29,t:"Experimental Design",tip:"Break your own rules. Try a layout, color, or style you've never used.",w:5},
+  {d:30,t:"30-Day Journey Recap",tip:"Celebrate! Create a milestone post showing your growth and best designs.",w:5},
+];
+
+const weekNames = {1:"Week 1 — Foundation",2:"Week 2 — Promotion",3:"Week 3 — Storytelling",4:"Week 4 — Authority",5:"Week 5 — Finale"};
+const weekColors = {1:"var(--gold)",2:"var(--coral)",3:"var(--teal)",4:"var(--lavender)",5:"#E84094"};
+
+const wrap = document.getElementById('challengeWrap');
+let currentWeek = 0;
+
+challenge.forEach(day=>{
+  if(day.w !== currentWeek){
+    currentWeek = day.w;
+    const wl = document.createElement('div');
+    wl.className = 'week-label';
+    wl.style.color = weekColors[day.w];
+    wl.textContent = weekNames[day.w];
+    wrap.appendChild(wl);
+    const grid = document.createElement('div');
+    grid.className = 'challenge-grid';
+    grid.id = 'week'+day.w;
+    wrap.appendChild(grid);
+  }
+  const g = document.getElementById('week'+day.w);
+  const card = document.createElement('div');
+  card.className = `day-card week${day.w} reveal`;
+  card.innerHTML = `
+    <div class="day-num" style="color:${weekColors[day.w]}">${day.d}</div>
+    <div class="day-content">
+      <div class="day-title">Day ${day.d}: ${day.t}</div>
+      <div class="day-tip">${day.tip}</div>
+    </div>`;
+  g.appendChild(card);
+});
+
+/* ── SCROLL REVEAL ── */
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){
+      setTimeout(()=>e.target.classList.add('visible'), i*30);
+      obs.unobserve(e.target);
+    }
+  });
+},{threshold:0.05});
+document.querySelectorAll('.reveal,.color-card,.idea-card,.day-card').forEach(el=>{
+  el.classList.add('reveal');
+  obs.observe(el);
+});
+</script>
+</body>
+</html>
